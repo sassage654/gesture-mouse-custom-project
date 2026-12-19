@@ -1,0 +1,5 @@
+# Install torch and torchvision for CPU or CUDA as shown in README.md.
+numpy==2.2.6
+opencv-python==5.1.0.95; sys_platform != "win32"
+opencv-python==4.11.0.86; sys_platform == "win32"
+PyAutoGUI==0.9.54

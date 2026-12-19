@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手势鼠标测试</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #111c24; color: #f1f7fb; }
+  body { margin: 0; }
+  header {
+    position: sticky; top: 0; display: flex; flex-wrap: wrap; align-items: center;
+    gap: 0.75rem 1.25rem; background: #1d313d; border-bottom: 1px solid #476272; padding: 1rem;
+  }
+  button {
+    font: inherit; font-weight: 700; cursor: pointer; padding: 0.7rem 1rem;
+    border: 2px solid transparent; border-radius: 0.5rem; background: #ffe082; color: #1e241a;
+  }
+  button:hover, button:focus-visible { border-color: #fff; background: #fff0aa; }
+  output { font-variant-numeric: tabular-nums; font-weight: 700; }
+  section { display: grid; min-height: 72vh; place-items: center; border-bottom: 1px solid #476272; }
+  section:nth-child(2) { background: #173e43; }
+  section:nth-child(3) { background: #3e324a; }
+  h2 { font-size: clamp(2rem, 8vw, 4rem); margin: 0; }
+</style>
+<header>
+  <button id="click-target" type="button">单击测试</button>
+  <span>单击次数 <output id="clicks" aria-live="polite">0</output></span>
+  <span>滚动位置 <output id="position">0%</output></span>
+</header>
+<main>
+  <section><h2>顶部</h2></section>
+  <section><h2>中部</h2></section>
+  <section><h2>底部</h2></section>
+</main>
+<script>
+  let clickCount = 0;
+  const clicks = document.getElementById('clicks');
+  const position = document.getElementById('position');
+  document.getElementById('click-target').addEventListener('click', () => {
+    clickCount += 1;
+    clicks.value = clickCount;
+  });
+  function updatePosition() {
+    const scroller = document.scrollingElement;
+    const range = scroller.scrollHeight - scroller.clientHeight;
+    position.value = range > 0 ? `${Math.round(100 * scroller.scrollTop / range)}%` : '0%';
+  }
+  window.addEventListener('scroll', updatePosition, { passive: true });
+  window.addEventListener('resize', updatePosition);
+  updatePosition();
+</script>
+</html>

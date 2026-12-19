@@ -1,0 +1,35 @@
+{
+  "frames": 96,
+  "simulated_actions": {
+    "move": 10,
+    "click": 1,
+    "scroll_up": 5,
+    "scroll_down": 5
+  },
+  "fps": 16,
+  "confidence": 0.35,
+  "scroll_rate": 4,
+  "scroll_steps": 1,
+  "source": "Selected validation stills, retained only when the expected class was the sole detection and IoU >= 0.50",
+  "validation_images": {
+    "palm": [
+      "palm_05870a38-6361-4713-bc9f-c4a5631ef19b.jpg",
+      "palm_07edccb2-83b8-4787-bbc1-7f93e436a4f6.jpg"
+    ],
+    "fist": [
+      "fist_097f07b1-cff9-42ca-aa4b-4a5c73a22731.jpg"
+    ],
+    "like": [
+      "like_021c25fe-7e48-435f-8ad4-2ea64645f09b.jpg"
+    ],
+    "dislike": [
+      "dislike_06faca9c-71cc-4589-bd07-14453fd74da0.jpg"
+    ]
+  },
+  "previous_124_frame_replay": {
+    "move": 1,
+    "click": 2,
+    "scroll_up": 7,
+    "scroll_down": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "split_counts": {
+    "train": {
+      "images": 6480,
+      "subjects": 2748,
+      "background_images": 845,
+      "boxes": {
+        "palm": 1417,
+        "fist": 1404,
+        "like": 1383,
+        "dislike": 1431
+      }
+    },
+    "val": {
+      "images": 733,
+      "subjects": 334,
+      "background_images": 96,
+      "boxes": {
+        "palm": 162,
+        "fist": 167,
+        "like": 151,
+        "dislike": 157
+      }
+    },
+    "test": {
+      "images": 859,
+      "subjects": 347,
+      "background_images": 112,
+      "boxes": {
+        "palm": 191,
+        "fist": 163,
+        "like": 198,
+        "dislike": 195
+      }
+    }
+  }
+}
