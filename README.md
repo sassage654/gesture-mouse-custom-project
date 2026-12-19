@@ -1,6 +1,6 @@
 # 基于目标检测的手势操控
 
-本工程用摄像头识别张掌、握拳、拇指朝上和拇指朝下，控制光标移动、左键单击和双向滚动。检测网络、训练和评估使用 PyTorch 实现，从随机初始化开始训练。模型参考 YOLO11n 的多尺度融合和 FCOS 的无锚框预测，并加入可开关的 P2→P3 浅层细节融合分支。运行自建检测器使用 `--detector custom`。 [YOLO11 模型说明](https://docs.ultralytics.com/models/yolo11/) · [FCOS 论文](https://arxiv.org/abs/1904.01355)
+本工程是本人的深度学习实践课程的大作业，用摄像头识别张掌、握拳、拇指朝上和拇指朝下，控制光标移动、左键单击和双向滚动。检测网络、训练和评估使用 PyTorch 实现，从随机初始化开始训练。模型参考 YOLO11n 的多尺度融合和 FCOS 的无锚框预测，并加入可开关的 P2→P3 浅层细节融合分支。运行自建检测器使用 `--detector custom`。 [YOLO11 模型说明](https://docs.ultralytics.com/models/yolo11/) · [FCOS 论文](https://arxiv.org/abs/1904.01355)
 
 | 文件 | 用途 |
 | --- | --- |
